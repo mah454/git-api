@@ -1,4 +1,4 @@
-package ir.moke.git4j;
+package ir.moke.git;
 
 import ir.moke.kafir.http.Kafir;
 
@@ -6,20 +6,20 @@ import javax.net.ssl.SSLContext;
 import java.net.http.HttpClient;
 import java.util.Optional;
 
-public class Git4j {
+public class GitAPI {
     private static final String baseURL = "http://%s:%s";
 
     private final String host;
     private final int port;
     private final SSLContext sslContext;
 
-    public Git4j(String host, int port) {
+    public GitAPI(String host, int port) {
         this.host = host;
         this.port = port;
         this.sslContext = null;
     }
 
-    public Git4j(String host, int port, SSLContext sslContext) {
+    public GitAPI(String host, int port, SSLContext sslContext) {
         this.host = host;
         this.port = port;
         this.sslContext = sslContext;

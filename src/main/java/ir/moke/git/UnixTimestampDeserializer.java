@@ -1,4 +1,4 @@
-package ir.moke.git4j;
+package ir.moke.git;
 
 import com.fasterxml.jackson.core.JsonParser;
 import com.fasterxml.jackson.databind.DeserializationContext;
