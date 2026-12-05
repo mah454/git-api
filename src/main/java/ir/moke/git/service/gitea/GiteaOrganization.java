@@ -21,6 +21,6 @@ public interface GiteaOrganization {
     HttpResponse<List<Repository>> repos(@PathParameter("name") String name);
 
     @GET("/api/v1/user/orgs")
-    HttpResponse<List<Repository>> userOrgs(@PathParameter("name") String name);
+    HttpResponse<List<Organization>> userOrgs();
 
 }
