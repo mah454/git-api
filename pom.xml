@@ -33,7 +33,7 @@
         <dependency>
             <groupId>ir.moke</groupId>
             <artifactId>kafir</artifactId>
-            <version>1.5.3</version>
+            <version>1.6</version>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

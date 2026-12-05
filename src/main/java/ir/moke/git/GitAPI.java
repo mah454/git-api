@@ -5,7 +5,7 @@ import ir.moke.kafir.http.Kafir;
 import javax.net.ssl.SSLContext;
 import java.net.Authenticator;
 import java.net.http.HttpClient;
-import java.util.Optional;
+import java.util.Map;
 
 public class GitAPI {
     private static final String baseURL = "http://%s:%s";
@@ -21,7 +21,7 @@ public class GitAPI {
         this.sslContext = null;
     }
 
-    public GitAPI(String host, int port,Authenticator authenticator) {
+    public GitAPI(String host, int port, Authenticator authenticator) {
         this.host = host;
         this.port = port;
         this.sslContext = null;
@@ -39,6 +39,7 @@ public class GitAPI {
                 .setBaseUri(baseURL.formatted(host, port))
                 .setSslContext(sslContext)
                 .setAuthenticator(authenticator)
+                .setHeaders(Map.of("Content-Type", "application/json"))
                 .setVersion(HttpClient.Version.HTTP_2);
 
         return kafirBuilder.build(clazz);
