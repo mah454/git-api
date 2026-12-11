@@ -33,4 +33,10 @@ class GiteaRepositoryTest {
         HttpResponse<List<Tag>> response = giteaRepo.tags(owner,repo);
         System.out.println(JsonUtils.toJson(response.body()));
     }
+
+    @Test
+    void repository() throws JsonProcessingException {
+        HttpResponse<Repository> response = giteaRepo.repository(owner,repo);
+        System.out.println(JsonUtils.toJson(response.body()));
+    }
 }
