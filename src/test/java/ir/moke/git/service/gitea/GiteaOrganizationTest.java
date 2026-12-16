@@ -12,7 +12,7 @@ import java.util.Map;
 
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 public class GiteaOrganizationTest {
-    private static final GitAPI git = new GitAPI("127.0.0.1", 3000, Map.of("Authorization", "token c75bce91e03f2523f763d7e650f42d91c962a9f7"));
+    private static final GitAPI git = new GitAPI("127.0.0.1", 3000, Map.of("Authorization", "token 18086304f7be61f57d369cabdb60c3ed361cc80b"));
     private static final GiteaOrganization gitea = git.api(GiteaOrganization.class);
 
     private static String organization_name;
